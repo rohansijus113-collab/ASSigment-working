@@ -3,10 +3,10 @@
 A responsive portfolio website showcasing my projects and skills as a web developer.
 
 ## Live Demo
-[Visit My Portfolio](your-live-link-here)
+https://rohansijus113-collab.github.io/ASSigment-working/
 
 ## GitHub Repository
-[View Source Code](your-github-repo-link)
+https://github.com/rohansijus113-collab/ASSigment-working
 
 ## Technologies Used
 - HTML5
